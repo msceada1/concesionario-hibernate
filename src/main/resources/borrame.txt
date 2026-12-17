@@ -1,0 +1,1 @@
+fichero vacio para que se vea resources en git, borrar este fichero innecesario
